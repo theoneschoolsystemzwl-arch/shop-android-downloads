@@ -1,7 +1,7 @@
-# My Shop Android installers — v2.0.0
+# My Shop Android installers — v2.1.0
 
-Full-screen Android apps for Master and five independent shops. Download the APK for your own shop from this repository. Google Images opens the actual external search, downloaded images can be selected from the phone gallery, and WhatsApp image/QR sharing uses Android's share handoff. Choose the correct recipient in WhatsApp and tap Send.
+Full-screen Android apps for Master and five independent shops. Download only the APK for your own shop. Google Images opens an isolated viewer: hold an image or open it and tap Crop, then select the crop in the shop. Browser download, phone gallery, and clipboard import remain available. Existing WhatsApp receipt/QR sharing remains unchanged.
 
-These APKs replace the previous debug-signed installers. Sync all pending transactions before uninstalling the old app; uninstalling removes local app storage. Server data is unaffected. APKs require Android 7.0 or newer. All six were compiled, signature-checked and verified for their independent package/host; phone-specific integration still needs a real WhatsApp device test.
+These APKs are debug-signed with a newly generated build key. If Android refuses to update an older app, first verify pending work has synced to the server and back up any local drafts before uninstalling the older APK. Server data is not deleted by this release. Android 7.0 or newer is required. The six installers passed automated build/signature/package checks and checksum verification; a physical Android Google/WhatsApp integration test remains pending.
 
 Verify downloads using SHA256SUMS.
